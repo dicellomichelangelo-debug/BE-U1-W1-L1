@@ -47,7 +47,7 @@ public class Main {
         double latoB = scanner.nextDouble();
         System.out.println("Inserisci il lato C: ");
         double latoC = scanner.nextDouble();
-        double areaTriangolo = Es3.perimetroTriangolo(latoA, latoB, latoC);
+        double areaTriangolo = Es3.areaTriangolo(latoA, latoB, latoC);
         System.out.println("L'area del triangolo è: " + areaTriangolo);
         scanner.close();
     }

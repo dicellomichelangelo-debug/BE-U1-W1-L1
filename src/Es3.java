@@ -13,7 +13,7 @@ public class Es3 {
         }
     }
 
-    public static double perimetroTriangolo(double a, double b, double c) {
+    public static double areaTriangolo(double a, double b, double c) {
         double p = (a + b + c) / 2.0;
         double area = Math.sqrt(p * (p - a) * (p - b) * (p - c));
         return area;
